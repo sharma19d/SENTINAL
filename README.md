@@ -16,6 +16,14 @@ A 7-layer, multi-agent AI security appliance that discovers, monitors, and activ
 
 ---
 
+## Project at a glance
+
+SENTINEL is a local IoT monitoring prototype that brings device discovery, anomaly alerts, and a live dashboard together in one system.
+
+- **Engineering:** Python and FastAPI for the backend, React and Vite for the dashboard, WebSockets for live updates, Redis for events, and SQLite for device state.
+- **Evaluation:** The deployed anomaly detector reached **0.983 ROC-AUC** on held-out N-BaIoT devices. This is an offline dataset result, not production accuracy; performance varied substantially by traffic class.
+- **Evidence:** [Evaluation notes](#research--evaluation) · [Committed results](research/results/summary_models.json) · [Architecture](#system-architecture) · [Setup](#getting-started)
+
 ## What is SENTINEL?
 
 SENTINEL is a plug-and-play network security appliance that sits **transparently between your router and your devices** as a Layer 2 bridge. It requires zero reconfiguration on your router or devices and gives you full visibility and automated protection over your entire home network.
